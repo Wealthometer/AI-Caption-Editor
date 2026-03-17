@@ -1,0 +1,58 @@
+{
+  "language_code": "en",
+  "language_probability": 0.98,
+  "text": "Hello world!",
+  "words": [
+    {
+      "text": "Hello",
+      "type": "word",
+      "start": 0,
+      "end": 0.5,
+      "speaker_id": "speaker_1",
+      "characters": [
+        {
+          "text": "text",
+          "start": 0,
+          "end": 0.1
+        }
+      ]
+    },
+    {
+      "text": " ",
+      "type": "spacing",
+      "start": 0.5,
+      "end": 0.5,
+      "speaker_id": "speaker_1",
+      "characters": [
+        {
+          "text": "text",
+          "start": 0,
+          "end": 0.1
+        }
+      ]
+    },
+    {
+      "text": "world!",
+      "type": "word",
+      "start": 0.5,
+      "end": 1.2,
+      "speaker_id": "speaker_1",
+      "characters": [
+        {
+          "text": "text",
+          "start": 0,
+          "end": 0.1
+        }
+      ]
+    }
+  ],
+  "additional_formats": [
+    {
+      "requested_format": "requested_format",
+      "file_extension": "file_extension",
+      "content_type": "content_type",
+      "is_base64_encoded": true,
+      "content": "content"
+    }
+  ]
+}
